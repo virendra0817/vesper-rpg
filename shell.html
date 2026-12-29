@@ -1,0 +1,28 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Vesper • The Drowned Court</title>
+<style>
+body{margin:0;overflow:hidden;background:#101722;color:#ffedc7;font:14px Georgia;user-select:none}
+canvas{display:block}aside,header,footer,main,#hurt{position:absolute;pointer-events:none}
+#hurt{inset:0;background:radial-gradient(transparent 40%,#050916a8)}
+aside,header{top:5%;text-shadow:0 2px 4px black;letter-spacing:2px}
+aside{left:4%;padding-left:52px}aside:before{content:'✧';font:44px Georgia;position:absolute;left:0;top:-4px}
+header{right:4%;text-align:right}small{display:block;font:12px Georgia;letter-spacing:1px;margin-top:7px;color:#fff}
+meter{display:block;width:min(24vw,250px);height:9px;background:#12121b;border:1px solid #af9467;margin-top:8px;appearance:none}
+meter::-webkit-meter-bar{background:none;border:none}meter::-webkit-meter-optimum-value{background:linear-gradient(90deg,#8d2532,#ed6451)}
+footer,main{width:100%;text-align:center;letter-spacing:2px}
+footer{bottom:4%;font:13px Georgia;text-shadow:0 1px 3px black}
+span{color:#fff;margin:0 16px 0 5px}
+main{top:35%;padding:35px 0;background:linear-gradient(90deg,transparent,#07101de6,transparent);font-size:36px}
+</style>
+<div id="hurt"></div><aside>VESPER &nbsp; ◆ &nbsp; <b id="level"></b><meter id="life" max="100"></meter><meter id="energy" max="100"></meter><small id="health"></small></aside>
+<header><b id="zone"></b><small id="quest"></small></header>
+<main hidden></main>
+<footer>WASD<span>Move</span> Mouse<span>Look</span> Click / F<span>Slash</span> Space<span>Roll</span> E<span>Lock</span> C / RMB<span>Parry</span> Q<span>Flask</span> Esc<span>Pause</span></footer>
+<style>
+#energy::-webkit-meter-optimum-value{background:#7cbd96}
+#energy{height:6px;margin-top:4px}
+#boss,#note{position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);text-align:center;font:13px Georgia;letter-spacing:2px;text-shadow:0 1px 4px black}
+#boss{bottom:11%}#blood{width:52vw;height:12px}
+#note{top:20%;background:#090e1ccc;padding:9px 19px}
+footer{font-size:clamp(10px,1.3vw,14px)}
+</style>
+<div id="boss" hidden><b id="title"></b><meter id="blood" max="540"></meter></div><div id="note" hidden></div>

@@ -1,0 +1,1 @@
+{"name":"vesper-rpg","private":true,"type":"module","scripts":{"build":"bun bundle.mjs"},"dependencies":{"three":"0.170.0"}}
