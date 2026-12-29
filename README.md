@@ -6,7 +6,7 @@ A single-player, third-person action RPG built with Three.js. Defeat four warden
 
 ## Play
 
-Download or clone the repository and open game.html in a desktop browser with WebGL 2. Click inside the game to capture the mouse.
+[Play in your browser](https://virendra0817.github.io/vesper-rpg/) on a desktop with WebGL 2. For offline play, download the repository and open game.html. Click inside the game to capture the mouse.
 
 | Control | Action |
 | --- | --- |
